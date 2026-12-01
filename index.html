@@ -219,6 +219,15 @@ p{max-width:62ch}
 .stat .l{margin-top:.6rem;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--stone)}
 .proof__strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(2rem,4vw,3rem)}
 
+/* PROMO SESIÓN */
+.promo{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(1rem,3vw,2.5rem);align-items:center;background:var(--emerald-deep);color:var(--cream);padding:1.5rem var(--pad-x);transition:background .35s}
+.promo:hover{background:var(--noir)}
+.promo .eyebrow{color:#7ea892}
+.promo__t{font-size:clamp(1.05rem,1.8vw,1.35rem);letter-spacing:-.01em}
+.promo__p{font-size:.9rem;white-space:nowrap;color:rgba(241,236,228,.8)}
+.promo:hover .arrow{transform:translateX(3px)}
+@media(max-width:760px){.promo{grid-template-columns:1fr;gap:.5rem}}
+
 /* ============================================================
    LA SALIDA
    ============================================================ */
@@ -333,6 +342,7 @@ p{max-width:62ch}
   <div class="nav__links">
     <a href="#work"><span class="es">Trabajo</span><span class="en">Work</span></a>
     <a href="#salida">LA&nbsp;SALIDA.</a>
+    <a href="/sesion/"><span class="es">Sesión 1:1</span><span class="en">1:1 Session</span></a>
     <a href="#journal">Journal</a>
     <a href="#about"><span class="es">Sobre mí</span><span class="en">About</span></a>
     <a href="#contact"><span class="es">Contacto</span><span class="en">Contact</span></a>
@@ -348,6 +358,7 @@ p{max-width:62ch}
 <div class="mobile-menu" id="mobileMenu">
   <a href="#work" data-close><span class="es">Trabajo</span><span class="en">Work</span></a>
   <a href="#salida" data-close>LA SALIDA.</a>
+  <a href="/sesion/" data-close><span class="es">Sesión 1:1</span><span class="en">1:1 Session</span></a>
   <a href="#journal" data-close>Journal</a>
   <a href="#about" data-close><span class="es">Sobre mí</span><span class="en">About</span></a>
   <a href="#contact" data-close><span class="es">Contacto</span><span class="en">Contact</span></a>
@@ -477,6 +488,13 @@ p{max-width:62ch}
     </div>
   </div>
 </section>
+
+<!-- PROMO SESIÓN 1:1 -->
+<a href="/sesion/" class="promo reveal">
+  <span class="eyebrow"><span class="es">Nuevo · Cupo limitado</span><span class="en">New · Limited spots</span></span>
+  <span class="promo__t"><span class="es">Sesión 1:1 para diseñar tu 2027 — para ti o para regalar.</span><span class="en">A 1:1 session to design your 2027 — for you or as a gift.</span></span>
+  <span class="promo__p">$1,650 MXN · $89 USD <span class="arrow">→</span></span>
+</a>
 
 <!-- LA SALIDA -->
 <section class="salida section" id="salida">

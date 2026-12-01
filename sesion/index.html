@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Año nuevo, vida nueva · Sesión 1:1 — Diego Larios</title>
+<meta name="description" content="Una hora 1:1 con Diego Larios para aterrizar tus objetivos 2027 y convertir tus habilidades en ingresos remotos. Sales con un plan escrito. Para ti o para regalar.">
+<meta property="og:title" content="Sesión 1:1 · Tu plan 2027 — Diego Larios">
+<meta property="og:description" content="Una hora para aterrizar tus objetivos 2027 y monetizar tus habilidades. Sales con un plan escrito. También para regalar.">
+<meta property="og:image" content="https://diegolarios.com/images/hero.JPG">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --cream:#F1ECE4;--cream-2:#E7E1D6;--emerald:#143A32;--emerald-deep:#0F2A22;
+  --ink:#1A1A17;--noir:#111111;--stone:#8A7B6A;
+  --line:rgba(26,26,23,.14);--line-cream:rgba(241,236,228,.16);
+  --sans:'Helvetica Neue',Helvetica,'Inter','Segoe UI',Arial,sans-serif;
+  --pad-x:clamp(1.4rem,5vw,6rem);--sec-y:clamp(4.5rem,9vw,8rem);--maxw:1200px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;font-size:1.0625rem;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--emerald);color:var(--cream)}
+html[data-lang="es"] .en{display:none}
+html[data-lang="en"] .es{display:none}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--stone)}
+h1,h2,h3{font-weight:400;letter-spacing:-.015em;line-height:1.08}
+h2{font-size:clamp(1.6rem,3.2vw,2.4rem)}
+h3{font-size:1.15rem;font-weight:500;letter-spacing:-.01em}
+p{max-width:62ch}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--pad-x);padding-right:var(--pad-x)}
+.section{padding-top:var(--sec-y);padding-bottom:var(--sec-y)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-size:.9rem;letter-spacing:.02em;font-weight:500;padding:1em 1.6em;border-radius:100px;border:1px solid var(--ink);transition:.35s cubic-bezier(.2,.7,.2,1);cursor:pointer;background:transparent;color:var(--ink);font-family:inherit}
+.btn:hover{background:var(--ink);color:var(--cream)}
+.btn--solid{background:var(--emerald);border-color:var(--emerald);color:var(--cream)}
+.btn--solid:hover{background:var(--emerald-deep);border-color:var(--emerald-deep)}
+.btn--light{background:var(--cream);border-color:var(--cream);color:var(--emerald-deep)}
+.btn--light:hover{background:transparent;color:var(--cream)}
+.btn--ghost-light{border-color:var(--line-cream);color:var(--cream)}
+.btn--ghost-light:hover{background:var(--cream);color:var(--emerald-deep);border-color:var(--cream)}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:1rem var(--pad-x);color:var(--cream);transition:.4s}
+.nav.scrolled{color:var(--ink);background:rgba(241,236,228,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:.75rem;padding-bottom:.75rem}
+.nav b{font-weight:500;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase}
+.nav__r{display:flex;gap:1.2rem;align-items:center}
+.nav__r a{font-size:.85rem}
+.lang{font-size:.78rem;letter-spacing:.12em;font-weight:500;border:1px solid currentColor;border-radius:100px;padding:.35em .7em;background:transparent;color:inherit;cursor:pointer;font-family:inherit}
+
+/* HERO */
+.hero{position:relative;color:var(--cream);background:var(--emerald-deep);overflow:hidden}
+.hero__bg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,10,.55),rgba(8,15,10,.78)),url('../images/hero.JPG') center/cover}
+.hero__in{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,5rem);align-items:end;padding-top:clamp(7rem,14vw,10rem);padding-bottom:clamp(3.5rem,7vw,6rem)}
+.hero .eyebrow{color:rgba(241,236,228,.72);margin-bottom:1.3rem}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4.2rem);letter-spacing:-.025em;line-height:1.02;max-width:14ch}
+.hero__sub{margin-top:1.5rem;color:rgba(241,236,228,.85);font-size:clamp(1.02rem,1.35vw,1.18rem);max-width:46ch}
+.season{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.8rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,236,228,.8)}
+.season .dot{width:7px;height:7px;border-radius:50%;background:#7ea892}
+
+/* BUY CARD */
+.buy{background:var(--cream);color:var(--ink);border-radius:8px;padding:clamp(1.6rem,3vw,2.3rem);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.buy .k{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone)}
+.mode{display:grid;grid-template-columns:1fr 1fr;background:var(--cream-2);border-radius:100px;padding:4px;margin:1rem 0 1.4rem}
+.mode button{border:none;background:transparent;font-family:inherit;font-size:.85rem;padding:.65em .5em;border-radius:100px;cursor:pointer;color:var(--stone);transition:.25s}
+.mode button.on{background:var(--emerald);color:var(--cream)}
+.price{display:flex;align-items:baseline;gap:.5rem}
+.price .n{font-size:clamp(2.4rem,5vw,3.2rem);letter-spacing:-.03em;line-height:1}
+.price .c{font-size:.85rem;color:var(--stone);letter-spacing:.06em}
+.price-alt{font-size:.88rem;color:var(--stone);margin-top:.35rem}
+.buy ul{list-style:none;margin:1.3rem 0 1.5rem;border-top:1px solid var(--line)}
+.buy li{display:flex;gap:.7rem;padding:.6rem 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.buy li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--emerald);margin-top:.55em}
+.buy .btn{width:100%}
+.buy .btn+.btn{margin-top:.6rem}
+.fine{font-size:.74rem;color:var(--stone);margin-top:.9rem;text-align:center;max-width:none}
+.gift-note{display:none;font-size:.86rem;background:var(--cream-2);border-radius:6px;padding:.8rem 1rem;margin-bottom:1.1rem}
+.buy.is-gift .gift-note{display:block}
+
+/* INCLUDES */
+.inc__head{margin-bottom:clamp(2.2rem,4vw,3.4rem)}
+.inc__head h2{margin-top:1rem;max-width:20ch}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.step{background:var(--cream);padding:clamp(1.6rem,3vw,2.4rem)}
+.step .num{font-size:.74rem;letter-spacing:.2em;color:var(--stone)}
+.step h3{margin:1.2rem 0 .7rem}
+.step p{color:rgba(26,26,23,.72);font-size:.96rem}
+
+/* FOR WHO */
+.who{background:var(--noir);color:var(--cream)}
+.who .eyebrow{color:rgba(241,236,228,.55)}
+.who__grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+.who h2{margin-top:1rem;max-width:16ch}
+.who ul{list-style:none}
+.who li{padding:1.05rem 0;border-top:1px solid var(--line-cream);color:rgba(241,236,228,.88);display:flex;gap:1rem}
+.who li:last-child{border-bottom:1px solid var(--line-cream)}
+.who li span.n{color:var(--stone);font-size:.78rem;letter-spacing:.14em;padding-top:.2em}
+
+/* GIFT */
+.gift{background:var(--emerald);color:var(--cream)}
+.gift .eyebrow{color:rgba(241,236,228,.6)}
+.gift__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.gift h2{margin:1rem 0 1.3rem;font-size:clamp(1.9rem,4vw,3rem);max-width:16ch}
+.gift p{color:rgba(241,236,228,.84)}
+.gift p+p{margin-top:1rem}
+.cert{background:var(--cream);color:var(--ink);border-radius:8px;padding:2rem;aspect-ratio:1.6/1;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-2.5deg);box-shadow:0 30px 60px -30px rgba(0,0,0,.55);border:1px solid var(--line)}
+.cert .top{display:flex;justify-content:space-between;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone)}
+.cert .mid{font-size:clamp(1.3rem,2.4vw,1.8rem);letter-spacing:-.02em;line-height:1.1}
+.cert .mid small{display:block;font-size:.8rem;letter-spacing:.04em;color:var(--stone);margin-top:.6rem}
+.cert .bot{display:flex;justify-content:space-between;font-size:.74rem;color:var(--stone);border-top:1px solid var(--line);padding-top:.8rem}
+.gift .actions{margin-top:2rem;display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* TESTIMONIALS */
+.proof{background:var(--cream-2)}
+.proof h2{margin-top:1rem;margin-bottom:clamp(2rem,4vw,3rem)}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.quote{background:var(--cream);border-radius:8px;padding:clamp(1.6rem,3vw,2.4rem);display:flex;flex-direction:column;gap:1.4rem}
+.quote blockquote{font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.45;letter-spacing:-.005em}
+.quote .who-q{display:flex;align-items:center;gap:.8rem;font-size:.88rem}
+.quote .who-q img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.quote .who-q span{color:var(--stone);display:block;font-size:.8rem}
+
+/* ABOUT */
+.me__grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.me__ph{aspect-ratio:4/5;overflow:hidden;background:var(--emerald-deep)}
+.me__ph img{width:100%;height:100%;object-fit:cover}
+.me h2{margin:1rem 0 1.3rem;max-width:18ch}
+.me p+p{margin-top:1rem}
+.stats{display:flex;gap:clamp(1.5rem,4vw,3rem);margin-top:2rem}
+.stats .n{font-size:2rem;letter-spacing:-.03em;line-height:1}
+.stats .l{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--stone);margin-top:.4rem}
+
+/* FAQ */
+.faq h2{margin-top:1rem;margin-bottom:2rem}
+details{border-top:1px solid var(--line);padding:1.1rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:1.05rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--stone);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:.8rem;color:rgba(26,26,23,.74);font-size:.96rem}
+
+/* CTA */
+.cta{background:var(--emerald-deep);color:var(--cream);text-align:center}
+.cta h2{max-width:20ch;margin:0 auto 1rem;font-size:clamp(1.9rem,4vw,3rem)}
+.cta p{margin:0 auto 2rem;color:rgba(241,236,228,.78)}
+.cta .actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.footer{background:var(--noir);color:rgba(241,236,228,.6);padding:2rem var(--pad-x);font-size:.78rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer a:hover{color:var(--cream)}
+
+.mbar{display:none}
+@media(max-width:900px){
+  .hero__in,.who__grid,.gift__grid,.me__grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .me__ph{aspect-ratio:16/11;max-height:380px}
+  .cert{max-width:420px;transform:rotate(-1.5deg)}
+}
+@media(max-width:640px){
+  .nav__r a.hide-m{display:none}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--emerald-deep);color:var(--cream);padding:.75rem 1rem;gap:.8rem;align-items:center;justify-content:space-between;transform:translateY(110%);transition:.35s}
+  .mbar.show{transform:none}
+  .mbar .p{font-size:.95rem}
+  .mbar .p small{display:block;font-size:.7rem;color:rgba(241,236,228,.6)}
+  .mbar .btn{padding:.75em 1.2em}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="/"><b>Diego Larios</b></a>
+  <div class="nav__r">
+    <a href="/#salida" class="hide-m">LA&nbsp;SALIDA.</a>
+    <a href="#comprar"><span class="es">Reservar</span><span class="en">Book</span></a>
+    <button class="lang" id="lang" aria-label="Switch language">EN</button>
+  </div>
+</nav>
+
+<!-- HERO + COMPRA -->
+<header class="hero">
+  <div class="hero__bg"></div>
+  <div class="wrap hero__in">
+    <div>
+      <p class="eyebrow"><span class="es">Sesión 1:1 · Cupo limitado</span><span class="en">1:1 Session · Limited spots</span></p>
+      <h1><span class="es">Año nuevo, vida nueva. Tus reglas.</span><span class="en">New year, new life. Your rules.</span></h1>
+      <p class="hero__sub">
+        <span class="es">Nuevas metas, más libertad, y tú decides desde dónde trabajas. Yo te ayudo: una hora conmigo para aterrizar tus objetivos 2027, encontrar la habilidad que ya puede pagarte desde cualquier lugar, y salir con un plan escrito para ir por ello.</span>
+        <span class="en">New goals, more freedom, and you decide where you work from. I'll help you get there: one hour with me to pin down your 2027 goals, find the skill that can already pay you from anywhere, and leave with a written plan to go for it.</span>
+      </p>
+      <p class="season"><span class="dot"></span><span class="es">Para ti o para regalar · Navidad y Reyes</span><span class="en">For you or as a gift · Holiday season</span></p>
+    </div>
+
+    <div class="buy" id="comprar">
+      <span class="k"><span class="es">Sesión 1:1 + plan personalizado</span><span class="en">1:1 session + personal plan</span></span>
+      <div class="mode" role="tablist">
+        <button class="on" data-mode="me"><span class="es">Para mí</span><span class="en">For me</span></button>
+        <button data-mode="gift"><span class="es">Para regalar</span><span class="en">As a gift</span></button>
+      </div>
+      <div class="price">
+        <span class="n" data-price="mxn">$1,650</span><span class="c">MXN</span>
+      </div>
+      <p class="price-alt"><span class="es">o $89 USD si pagas desde fuera de México</span><span class="en">or $89 USD if you pay from outside Mexico</span></p>
+      <ul>
+        <li><span class="es">60 minutos 1:1 por videollamada</span><span class="en">60 minutes 1:1 over video call</span></li>
+        <li><span class="es">Tus objetivos 2027, aterrizados en números</span><span class="en">Your 2027 goals, turned into numbers</span></li>
+        <li><span class="es">Plan escrito personalizado en 48 h</span><span class="en">Written personal plan within 48 h</span></li>
+        <li><span class="es">100% abonable a LA SALIDA.</span><span class="en">100% credited toward LA SALIDA.</span></li>
+      </ul>
+      <p class="gift-note"><span class="es">Te enviamos un certificado digital con el nombre de quien lo recibe en menos de 24 h, listo para regalar. Canjeable hasta el 28 de febrero de 2027.</span><span class="en">We'll send you a digital certificate with the recipient's name within 24 h, ready to give. Redeemable until February 28, 2027.</span></p>
+      <a class="btn btn--solid" data-pay="mxn" href="#" target="_blank" rel="noopener"><span class="es">Pagar $1,650 MXN</span><span class="en">Pay $1,650 MXN</span> →</a>
+      <a class="btn" data-pay="usd" href="#" target="_blank" rel="noopener"><span class="es">Pagar $89 USD</span><span class="en">Pay $89 USD</span></a>
+      <p class="fine"><span class="es">Pago seguro con Stripe · Solo 15 sesiones entre diciembre y febrero</span><span class="en">Secure payment by Stripe · Only 15 sessions between December and February</span></p>
+    </div>
+  </div>
+</header>
+
+<!-- QUÉ INCLUYE -->
+<section class="section">
+  <div class="wrap">
+    <div class="inc__head">
+      <p class="eyebrow"><span class="es">Cómo funciona</span><span class="en">How it works</span></p>
+      <h2><span class="es">Una hora bien usada vale más que un año dando vueltas.</span><span class="en">One well-spent hour beats a year going in circles.</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">01 — <span class="es">ANTES</span><span class="en">BEFORE</span></span>
+        <h3><span class="es">Llegas con contexto</span><span class="en">You arrive with context</span></h3>
+        <p><span class="es">Al pagar recibes el link para agendar y un cuestionario corto: qué sabes hacer, cuánto ganas hoy, a dónde quieres llegar. Así no perdemos ni un minuto.</span><span class="en">After paying you get a booking link and a short questionnaire: what you can do, what you earn today, where you want to go. So we don't waste a minute.</span></p>
+      </div>
+      <div class="step">
+        <span class="num">02 — <span class="es">LA SESIÓN</span><span class="en">THE SESSION</span></span>
+        <h3><span class="es">60 minutos, solo tú y yo</span><span class="en">60 minutes, just you and me</span></h3>
+        <p><span class="es">Revisamos tus objetivos 2027, la habilidad que más rápido puede pagarte, a quién vendérsela, cuánto cobrar y los números reales de trabajar remoto.</span><span class="en">We go over your 2027 goals, the skill that can pay you fastest, who to sell it to, what to charge, and the real numbers of working remotely.</span></p>
+      </div>
+      <div class="step">
+        <span class="num">03 — <span class="es">DESPUÉS</span><span class="en">AFTER</span></span>
+        <h3><span class="es">Tu plan, por escrito</span><span class="en">Your plan, in writing</span></h3>
+        <p><span class="es">En 48 horas recibes tu plan personalizado: tu oferta, tus precios, tus primeros pasos semana a semana. Para que el impulso de la sesión no se quede en la sesión.</span><span class="en">Within 48 hours you get your personal plan: your offer, your prices, your first steps week by week. So the momentum doesn't stay in the call.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUIÉN -->
+<section class="who section">
+  <div class="wrap who__grid">
+    <div>
+      <p class="eyebrow"><span class="es">Para quién es</span><span class="en">Who it's for</span></p>
+      <h2><span class="es">Si te reconoces en alguna, es para ti.</span><span class="en">If any of these sound like you, it's for you.</span></h2>
+    </div>
+    <ul>
+      <li><span class="n">01</span><span><span class="es">Tienes una habilidad (diseño, código, contenido, idiomas, lo que sea) y no sabes cómo cobrarla bien.</span><span class="en">You have a skill (design, code, content, languages, anything) and don't know how to charge for it well.</span></span></li>
+      <li><span class="n">02</span><span><span class="es">Llevas tiempo diciendo "algún día me voy a trabajar desde donde sea".</span><span class="en">You've been saying "someday I'll work from anywhere" for a while.</span></span></li>
+      <li><span class="n">03</span><span><span class="es">Quieres empezar 2027 con dirección, no solo con propósitos.</span><span class="en">You want to start 2027 with direction, not just resolutions.</span></span></li>
+      <li><span class="n">04</span><span><span class="es">Quieres hablar con alguien que ya lo está haciendo, no con alguien que lo leyó.</span><span class="en">You want to talk to someone who's doing it, not someone who read about it.</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- REGALO -->
+<section class="gift section" id="regalo">
+  <div class="wrap gift__grid">
+    <div>
+      <p class="eyebrow"><span class="es">Para regalar</span><span class="en">As a gift</span></p>
+      <h2><span class="es">Regálale a alguien la salida que siempre ha querido.</span><span class="en">Give someone the way out they've always wanted.</span></h2>
+      <p><span class="es">Todos conocemos a alguien que siempre habla de irse, de trabajar por su cuenta, de vivir distinto. Este año, en lugar de otra cosa que se queda en un cajón, regálale una hora y un plan.</span><span class="en">We all know someone who always talks about leaving, working for themselves, living differently. This year, instead of something that ends up in a drawer, give them an hour and a plan.</span></p>
+      <p><span class="es">Eliges "Para regalar", pagas, y en menos de 24 h te llega un certificado digital con su nombre. Lo puede canjear hasta el 28 de febrero de 2027.</span><span class="en">Choose "As a gift", pay, and within 24 h you'll receive a digital certificate with their name. They can redeem it until February 28, 2027.</span></p>
+      <div class="actions">
+        <a href="#comprar" class="btn btn--light" data-set-gift><span class="es">Regalar una sesión</span><span class="en">Gift a session</span> →</a>
+      </div>
+    </div>
+    <div class="cert" aria-hidden="true">
+      <div class="top"><span>Diego Larios</span><span><span class="es">Certificado de regalo</span><span class="en">Gift certificate</span></span></div>
+      <div class="mid"><span class="es">Una sesión 1:1 para diseñar tu 2027</span><span class="en">A 1:1 session to design your 2027</span><small><span class="es">Para: alguien que ya siente que hay otra forma de vivir</span><span class="en">For: someone who already senses there's another way to live</span></small></div>
+      <div class="bot"><span>60 min + plan</span><span><span class="es">Válido hasta 28·02·2027</span><span class="en">Valid until 28·02·2027</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS (se muestra solo si hay testimonios en el arreglo TESTIMONIOS) -->
+<section class="proof section" id="testimonios" hidden>
+  <div class="wrap">
+    <p class="eyebrow"><span class="es">Quienes ya lo hicieron</span><span class="en">People who've done it</span></p>
+    <h2><span class="es">Lo que dicen después de la sesión.</span><span class="en">What they say after the session.</span></h2>
+    <div class="quotes" id="quotes"></div>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section class="me section">
+  <div class="wrap me__grid">
+    <div class="me__ph"><img src="../images/diego-retrato.jpg" alt="Diego Larios" loading="lazy"></div>
+    <div>
+      <p class="eyebrow"><span class="es">Con quién hablas</span><span class="en">Who you'll talk to</span></p>
+      <h2><span class="es">Hola, soy Diego. Esto lo estoy viviendo, no lo estoy teorizando.</span><span class="en">Hi, I'm Diego. I'm living this, not theorizing about it.</span></h2>
+      <p><span class="es">Llevo más de ocho años en diseño y desarrollo. Fundé WD Studio, donde hago sitios, marcas y fotografía para propiedades de lujo. En 2026 diseñé mi vida para trabajarla desde cualquier lugar; hoy escribo esto desde Bali.</span><span class="en">I've spent 8+ years in design and development. I founded WD Studio, where I build websites, brands and photography for luxury properties. In 2026 I designed my life to work from anywhere; today I'm writing this from Bali.</span></p>
+      <p><span class="es">En la sesión te comparto lo que me funcionó, lo que no, y los números reales. Sin fórmulas mágicas.</span><span class="en">In the session I'll share what worked for me, what didn't, and the real numbers. No magic formulas.</span></p>
+      <div class="stats">
+        <div><div class="n">8+</div><div class="l"><span class="es">Años</span><span class="en">Years</span></div></div>
+        <div><div class="n">58+</div><div class="l"><span class="es">Proyectos</span><span class="en">Projects</span></div></div>
+        <div><div class="n">17+</div><div class="l"><span class="es">Países</span><span class="en">Countries</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section" style="background:var(--cream-2)">
+  <div class="wrap" style="max-width:860px">
+    <p class="eyebrow"><span class="es">Preguntas</span><span class="en">Questions</span></p>
+    <h2><span class="es">Lo que más me preguntan.</span><span class="en">What people ask most.</span></h2>
+    <details><summary><span class="es">¿Cuándo puedo agendar?</span><span class="en">When can I book?</span></summary><p><span class="es">Entre diciembre de 2026 y el 28 de febrero de 2027. Al pagar recibes el link para elegir horario; tengo horarios que funcionan para Latinoamérica, Estados Unidos y Europa.</span><span class="en">Between December 2026 and February 28, 2027. After paying you get a link to pick a time; I have slots that work for Latin America, the US and Europe.</span></p></details>
+    <details><summary><span class="es">¿Es por videollamada?</span><span class="en">Is it a video call?</span></summary><p><span class="es">Sí, por Google Meet o Zoom. Solo necesitas internet estable y ganas de trabajar en tu plan.</span><span class="en">Yes, over Google Meet or Zoom. All you need is a stable connection and the will to work on your plan.</span></p></details>
+    <details><summary><span class="es">¿Qué recibo exactamente después?</span><span class="en">What exactly do I get afterwards?</span></summary><p><span class="es">Un documento con tu plan: la oferta que vas a vender, a quién, a qué precio, y tus primeros pasos semana a semana. Te llega en 48 horas.</span><span class="en">A document with your plan: the offer you'll sell, to whom, at what price, and your first steps week by week. It arrives within 48 hours.</span></p></details>
+    <details><summary><span class="es">¿Cómo funciona si lo regalo?</span><span class="en">How does it work as a gift?</span></summary><p><span class="es">Pagas tú y nos dices el nombre de quien lo recibe. En menos de 24 h te mandamos el certificado digital para que se lo entregues. Esa persona agenda cuando quiera, antes del 28 de febrero de 2027.</span><span class="en">You pay and tell us the recipient's name. Within 24 h we send you the digital certificate to give them. They book whenever they want, before February 28, 2027.</span></p></details>
+    <details><summary><span class="es">¿Y si después quiero entrar a LA SALIDA.?</span><span class="en">What if I want to join LA SALIDA. afterwards?</span></summary><p><span class="es">Lo que pagaste por la sesión se descuenta completo del programa si entras en los 30 días siguientes a tu sesión.</span><span class="en">What you paid for the session is fully credited toward the program if you join within 30 days of your session.</span></p></details>
+    <details><summary><span class="es">¿Puedo cambiar la fecha?</span><span class="en">Can I reschedule?</span></summary><p><span class="es">Sí, con al menos 24 horas de aviso.</span><span class="en">Yes, with at least 24 hours' notice.</span></p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta section">
+  <div class="wrap">
+    <h2><span class="es">2027 llega igual. Que llegue con tus reglas.</span><span class="en">2027 is coming anyway. Make it come on your terms.</span></h2>
+    <p><span class="es">15 sesiones entre diciembre y febrero. $1,650 MXN · $89 USD.</span><span class="en">15 sessions between December and February. $1,650 MXN · $89 USD.</span></p>
+    <div class="actions">
+      <a href="#comprar" class="btn btn--light"><span class="es">Reservar mi sesión</span><span class="en">Book my session</span> →</a>
+      <a href="#comprar" class="btn btn--ghost-light" data-set-gift><span class="es">Regalar una sesión</span><span class="en">Gift a session</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>© 2026 Diego Larios</span>
+  <span><a href="/">diegolarios.com</a> · <a href="https://instagram.com/foreverrjung" target="_blank" rel="noopener">@foreverrjung</a> · <a href="mailto:diego@wdstudio.agency">diego@wdstudio.agency</a></span>
+</footer>
+
+<div class="mbar" id="mbar">
+  <span class="p">$1,650 MXN<small>$89 USD · <span class="es">sesión + plan</span><span class="en">session + plan</span></small></span>
+  <a href="#comprar" class="btn btn--light"><span class="es">Reservar</span><span class="en">Book</span></a>
+</div>
+
+<script>
+/* ==========================================================
+   CONFIGURACIÓN — edita solo esta parte
+   ========================================================== */
+
+// Links de pago de Stripe (Payment Links). Mientras estén vacíos,
+// los botones abren WhatsApp con un mensaje listo.
+// Tip: en Stripe agrega un campo personalizado "¿Es regalo? Nombre de quien lo recibe".
+const STRIPE = {
+  mxn: 'https://buy.stripe.com/aFacN5dNf270f3h99b2Nq04',  // $1,650 MXN
+  usd: 'https://buy.stripe.com/28E7sL4cFfXQ3kzetv2Nq05'   // $89 USD
+};
+const WHATSAPP = 'https://wa.link/al6913';
+
+// Testimonios. La sección se muestra sola en cuanto haya al menos uno.
+// foto es opcional (ruta a una imagen en /images/).
+const TESTIMONIOS = [
+  // { es: 'Texto del testimonio en español', en: 'Testimonial in English', nombre: 'Nombre', detalle: 'Ciudad · a qué se dedica', foto: '' },
+];
+
+/* ========================================================== */
+
+const html=document.documentElement, langBtn=document.getElementById('lang');
+function setLang(l){html.dataset.lang=l;html.lang=l;langBtn.textContent=l==='es'?'EN':'ES';}
+langBtn.addEventListener('click',()=>setLang(html.dataset.lang==='es'?'en':'es'));
+if((navigator.language||'').toLowerCase().startsWith('en')) setLang('en');
+
+const nav=document.getElementById('nav'), mbar=document.getElementById('mbar'), buy=document.getElementById('comprar');
+const onScroll=()=>{
+  nav.classList.toggle('scrolled',scrollY>60);
+  const r=buy.getBoundingClientRect();
+  mbar.classList.toggle('show', r.bottom<0);
+};
+onScroll(); addEventListener('scroll',onScroll,{passive:true});
+
+// Para mí / Para regalar
+let mode='me';
+function setMode(m){
+  mode=m;
+  buy.classList.toggle('is-gift',m==='gift');
+  document.querySelectorAll('.mode button').forEach(b=>b.classList.toggle('on',b.dataset.mode===m));
+}
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
+document.querySelectorAll('[data-set-gift]').forEach(a=>a.addEventListener('click',()=>setMode('gift')));
+
+// Botones de pago
+document.querySelectorAll('[data-pay]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const cur=a.dataset.pay, link=STRIPE[cur];
+    if(link){
+      e.preventDefault();
+      window.open(link,'_blank','noopener');
+      return;
+    }
+    e.preventDefault();
+    window.open(WHATSAPP,'_blank','noopener');
+  });
+});
+
+// Testimonios
+if(TESTIMONIOS.length){
+  const box=document.getElementById('quotes');
+  const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  box.innerHTML=TESTIMONIOS.map(t=>`
+    <figure class="quote">
+      <blockquote><span class="es">“${esc(t.es)}”</span><span class="en">“${esc(t.en||t.es)}”</span></blockquote>
+      <figcaption class="who-q">${t.foto?`<img src="${esc(t.foto)}" alt="">`:''}<div>${esc(t.nombre)}<span>${esc(t.detalle)}</span></div></figcaption>
+    </figure>`).join('');
+  document.getElementById('testimonios').hidden=false;
+}
+</script>
+</body>
+</html>
