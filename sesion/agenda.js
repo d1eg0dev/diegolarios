@@ -7,7 +7,7 @@
    Mientras esté vacío, las páginas muestran un botón de WhatsApp.
 */
 window.AGENDA = {
-  sesion: '',                       // Sesión 1:1 · 60 min
+  sesion: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1A9Y4TgaHmjn1OiTFuIGFTBfuIMFmCTZOCIjSKjQNGjUT-7TefVdMRWIfApewAKRaUOF7pVv_P',  // Sesión 1:1 · 60 min
   whatsapp: 'https://wa.link/al6913'
 };
 
