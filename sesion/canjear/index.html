@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Canjea tu sesión de regalo — Diego Larios</title>
+<style>
+:root{--cream:#F1ECE4;--cream-2:#E7E1D6;--emerald:#143A32;--emerald-deep:#0F2A22;--ink:#1A1A17;--stone:#8A7B6A;--gold:#C9A45C;--line:rgba(26,26,23,.14);--sans:'Helvetica Neue',Helvetica,'Inter','Segoe UI',Arial,sans-serif;--pad-x:clamp(1.4rem,5vw,6rem)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;font-size:1.0625rem}
+a{color:inherit;text-decoration:none}
+html[data-lang="es"] .en{display:none}html[data-lang="en"] .es{display:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 var(--pad-x)}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--stone)}
+h1,h2{font-weight:400;letter-spacing:-.02em;line-height:1.08}
+.top{background:var(--emerald-deep);color:var(--cream);padding:1.2rem 0}
+.top .wrap{display:flex;justify-content:space-between;align-items:center}
+.top b{font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem}
+.lang{font-size:.75rem;letter-spacing:.12em;border:1px solid currentColor;border-radius:100px;padding:.3em .7em;background:transparent;color:inherit;cursor:pointer;font-family:inherit}
+.hero{background:var(--emerald-deep);color:var(--cream);padding:clamp(3rem,7vw,5rem) 0 clamp(3rem,6vw,4.5rem)}
+.hero .eyebrow{color:#9cc4ae}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:1rem 0 1rem}
+.hero p{color:rgba(241,236,228,.85);max-width:56ch}
+.mode{display:inline-grid;grid-template-columns:1fr 1fr;background:rgba(241,236,228,.1);border-radius:100px;padding:4px;margin-top:2rem}
+.mode button{border:none;background:transparent;color:rgba(241,236,228,.75);font:inherit;font-size:.92rem;padding:.75em 1.4em;border-radius:100px;cursor:pointer;min-height:44px}
+.mode button.on{background:var(--cream);color:var(--emerald-deep)}
+.sec{padding:clamp(3rem,6vw,4.5rem) 0}
+.step{display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.6rem 0;border-top:1px solid var(--line)}
+.step .n{font-size:.78rem;letter-spacing:.18em;color:var(--stone);padding-top:.35rem}
+.step h2{font-size:1.5rem;margin-bottom:.5rem}
+.step p{color:rgba(26,26,23,.75);max-width:60ch}
+.cal{margin-top:1.2rem;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.cal iframe{display:block;width:100%;height:720px;border:0}
+.fallback{margin-top:1.2rem;background:var(--cream-2);border-radius:10px;padding:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-size:.92rem;font-weight:500;padding:1em 1.6em;border-radius:100px;border:1px solid var(--ink);min-height:44px;margin-top:1rem}
+.btn--solid{background:var(--emerald);border-color:var(--emerald);color:var(--cream)}
+ul.q{margin:.8rem 0 0 1.1rem;color:rgba(26,26,23,.75)}
+ul.q li{margin:.3rem 0}
+.gift-box{background:#fff;border:1px solid var(--line);border-top:8px solid var(--gold);border-radius:10px;padding:clamp(1.4rem,3vw,2.2rem)}
+.foot{padding:2rem 0;font-size:.8rem;color:var(--stone);border-top:1px solid var(--line)}
+[data-show]{display:none}
+body.m-me [data-show="me"],body.m-gift [data-show="gift"]{display:block}
+@media(max-width:640px){.cal iframe{height:900px}.step{grid-template-columns:1fr;gap:.3rem}}
+</style>
+</head>
+<body class="m-me">
+<div class="top"><div class="wrap"><a href="/"><b>Diego Larios</b></a><button class="lang" id="lang" aria-label="Switch language">EN</button></div></div>
+<header class="hero"><div class="wrap">
+  <p class="eyebrow" style="color:#D8B76E"><span class="es">Tienes un regalo</span><span class="en">You have a gift</span></p>
+  <h1><span class="es">Alguien quiere que tu 2027 sea distinto.</span><span class="en">Someone wants your 2027 to be different.</span></h1>
+  <p><span class="es">Te regalaron una sesión 1:1 conmigo: 60 minutos para aterrizar tus metas, encontrar la habilidad que ya puede pagarte desde cualquier lugar y salir con un plan escrito. Agéndala aquí antes del 28 de febrero de 2027.</span><span class="en">You&#39;ve been gifted a 1:1 session with me: 60 minutes to pin down your goals, find the skill that can already pay you from anywhere, and leave with a written plan. Book it here before February 28, 2027.</span></p>
+</div></header>
+<main class="sec"><div class="wrap">
+  <div data-show="me">
+    <div class="step"><span class="n">01</span><div>
+      <h2><span class="es">Elige tu día y hora</span><span class="en">Pick your day and time</span></h2>
+      <p><span class="es">Al agendar, escribe en las notas <b>quién te la regaló</b> para encontrar tu certificado. Los horarios están en tu zona horaria.</span><span class="en">When booking, write <b>who gave it to you</b> in the notes so I can match your certificate. Times are in your own time zone.</span></p>
+      <div class="cal"><iframe id="cal" title="Calendario para agendar tu sesión" hidden></iframe></div>
+      <div class="fallback" id="cal-fallback" hidden>
+        <p><span class="es">El calendario se está terminando de configurar. Escríbeme por WhatsApp y agendamos en un minuto.</span><span class="en">The calendar is being set up. Message me on WhatsApp and we&#39;ll book in a minute.</span></p>
+        <a class="btn btn--solid" data-cal-open target="_blank" rel="noopener"><span class="es">Agendar por WhatsApp</span><span class="en">Book on WhatsApp</span> →</a>
+      </div>
+    </div></div>
+    <div class="step"><span class="n">02</span><div>
+      <h2><span class="es">Llega con esto pensado</span><span class="en">Come with this in mind</span></h2>
+      <ul class="q">
+          <li><span class="es">¿Qué sabes hacer hoy (y qué te gusta hacer)?</span><span class="en">What can you do today (and what do you enjoy doing)?</span></li>
+          <li><span class="es">¿Cuánto ganas al mes y cuánto quieres ganar en 2027?</span><span class="en">How much do you earn per month, and how much do you want to earn in 2027?</span></li>
+          <li><span class="es">¿Desde dónde te gustaría estar trabajando en un año?</span><span class="en">Where would you like to be working from a year from now?</span></li>
+        </ul>
+      <p style="margin-top:.8rem"><span class="es">Te llega la confirmación con el link de la videollamada, y 48 horas después de la sesión, tu plan por escrito.</span><span class="en">You&#39;ll get a confirmation with the video call link, and your written plan within 48 hours after the session.</span></p>
+    </div></div>
+  </div>
+</div></main>
+<footer class="foot"><div class="wrap"><span class="es">¿Algo no funcionó? Escríbeme a</span><span class="en">Something didn&#39;t work? Write to</span> <a href="mailto:diego@wdstudio.agency"><u>diego@wdstudio.agency</u></a> · <a href="https://wa.link/al6913" target="_blank" rel="noopener"><u>WhatsApp</u></a></div></footer>
+<script src="/sesion/agenda.js"></script>
+<script>
+var h=document.documentElement,lb=document.getElementById('lang');
+function setLang(l){h.dataset.lang=l;h.lang=l;lb.textContent=l==='es'?'EN':'ES';}
+lb.addEventListener('click',function(){setLang(h.dataset.lang==='es'?'en':'es')});
+if((navigator.language||'').toLowerCase().indexOf('en')===0)setLang('en');
+</script>
+
+</body>
+</html>
