@@ -63,6 +63,13 @@ footer .mail{display:inline-block;font-size:clamp(34px,6.4vw,104px);line-height:
 .credits{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 28px;font-size:14px}
 .credits dd{margin:0}
 .seq{display:flex;flex-direction:column;gap:12px;padding:0 clamp(12px,1.2vw,16px)}
+.galeria{max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:start}
+.galeria .col{display:flex;flex-direction:column;gap:clamp(28px,4vw,56px)}
+.galeria .col:last-child{padding-top:clamp(80px,12vw,180px)}
+.galeria img{width:100%;height:auto;display:block;background:#EEE}
+.ficha{max-width:1120px;margin:0 auto;padding:clamp(64px,8vw,110px) clamp(20px,4vw,40px) clamp(48px,6vw,80px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px}
+.ficha h1{margin:0;font-size:clamp(44px,6vw,88px);line-height:.95;letter-spacing:-.02em}
+@media (max-width:760px){.galeria{grid-template-columns:1fr}.galeria .col:last-child{padding-top:0}}
 .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
 .seq img{width:100%}
 .seq .v{max-width:min(100%,760px);margin:0 auto}
@@ -189,26 +196,17 @@ def project(i):
                 f'{SITE}/work/{p["slug"]}/', f'/images/work/{p["cover"]}.jpg'), header()]
     cr = ''.join(f'<dt class="cap mute">{E(a)}</dt><dd>{E(b)}</dd>' for a, b in p['credits'])
     out.append(f"""<main>
-<section class="wrap px" style="padding-top:clamp(64px,8vw,120px);padding-bottom:clamp(48px,5vw,72px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:40px">
-<h1 class="serif" style="margin:0;font-size:clamp(56px,8vw,120px);line-height:.95;letter-spacing:-.02em;flex:1 1 520px">{E(p['title'])}</h1>
+<section class="ficha">
+<h1 class="serif">{E(p['title'])}</h1>
 <dl class="credits" style="flex:0 1 380px">{cr}</dl>
 </section>
-<section class="seq">""")
-    # horizontales a todo lo ancho; verticales de dos en dos (una sola, centrada)
-    def is_v(n):
-        w, h = size(n); return h > w
-    k, first = 0, True
-    while k < len(ims):
-        n = ims[k]
-        if is_v(n) and k + 1 < len(ims) and is_v(ims[k + 1]):
-            out.append('<div class="pair">' + ''.join(f'<div>{img(m, alt)}</div>' for m in ims[k:k + 2]) + '</div>'); k += 2
-        elif is_v(n):
-            out.append(f'<div class="v">{img(n, alt)}</div>'); k += 1
-        else:
-            out.append(f'<div>{img(n, alt, eager=first)}</div>'); k += 1
-        if first and p.get('note'):
-            out.append(f'<p class="serif" style="margin:0;padding:clamp(64px,8vw,120px) clamp(8px,2vw,24px);max-width:760px;font-size:clamp(26px,2.6vw,36px);line-height:1.2">{E(p["note"])}</p>')
-        first = False
+<section class="galeria" aria-label="{E(p['title'])}">""")
+    cols = [[], []]
+    for i, n in enumerate(ims):
+        cols[i % 2].append(img(n, alt, eager=i < 2))
+    out.append(''.join('<div class="col">' + ''.join(c) + '</div>' for c in cols))
+    if p.get('note'):
+        out.append(f'</section><p class="serif" style="max-width:760px;margin:0 auto;padding:clamp(64px,8vw,120px) clamp(20px,4vw,40px);font-size:clamp(26px,2.6vw,36px);line-height:1.2">{E(p["note"])}</p><section>')
     out.append(f"""</section>
 </main>
 <nav aria-label="More work" class="px" style="padding-top:clamp(96px,10vw,150px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">

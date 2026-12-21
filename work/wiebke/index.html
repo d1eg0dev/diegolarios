@@ -58,6 +58,13 @@ footer .mail{display:inline-block;font-size:clamp(34px,6.4vw,104px);line-height:
 .credits{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 28px;font-size:14px}
 .credits dd{margin:0}
 .seq{display:flex;flex-direction:column;gap:12px;padding:0 clamp(12px,1.2vw,16px)}
+.galeria{max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:start}
+.galeria .col{display:flex;flex-direction:column;gap:clamp(28px,4vw,56px)}
+.galeria .col:last-child{padding-top:clamp(80px,12vw,180px)}
+.galeria img{width:100%;height:auto;display:block;background:#EEE}
+.ficha{max-width:1120px;margin:0 auto;padding:clamp(64px,8vw,110px) clamp(20px,4vw,40px) clamp(48px,6vw,80px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px}
+.ficha h1{margin:0;font-size:clamp(44px,6vw,88px);line-height:.95;letter-spacing:-.02em}
+@media (max-width:760px){.galeria{grid-template-columns:1fr}.galeria .col:last-child{padding-top:0}}
 .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
 .seq img{width:100%}
 .seq .v{max-width:min(100%,760px);margin:0 auto}
@@ -76,17 +83,12 @@ footer .mail{display:inline-block;font-size:clamp(34px,6.4vw,104px);line-height:
 </header>
 <nav class="navmob cap" aria-label="Main"><a href="/#work">Work</a><a href="/#journal">Journal</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
 <main>
-<section class="wrap px" style="padding-top:clamp(64px,8vw,120px);padding-bottom:clamp(48px,5vw,72px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:40px">
-<h1 class="serif" style="margin:0;font-size:clamp(56px,8vw,120px);line-height:.95;letter-spacing:-.02em;flex:1 1 520px">Wiebke</h1>
+<section class="ficha">
+<h1 class="serif">Wiebke</h1>
 <dl class="credits" style="flex:0 1 380px"><dt class="cap mute">Model</dt><dd>Wiebke</dd><dt class="cap mute">Photography</dt><dd>Diego Larios</dd><dt class="cap mute">Location</dt><dd>Da Nang, Vietnam, 2026</dd></dl>
 </section>
-<section class="seq">
-<div><img src="/images/work/wiebke-29.jpg" alt="Wiebke" width="1600" height="1492" decoding="async"></div>
-<div><img src="/images/work/wiebke-22.jpg" alt="Wiebke" width="1600" height="1067" loading="lazy" decoding="async"></div>
-<div><img src="/images/work/wiebke-38.jpg" alt="Wiebke" width="1600" height="1067" loading="lazy" decoding="async"></div>
-<div><img src="/images/work/wiebke-30.jpg" alt="Wiebke" width="1600" height="1569" loading="lazy" decoding="async"></div>
-<div><img src="/images/work/wiebke-21.jpg" alt="Wiebke" width="1600" height="1527" loading="lazy" decoding="async"></div>
-<div class="v"><img src="/images/work/wiebke-06.jpg" alt="Wiebke" width="1600" height="2023" loading="lazy" decoding="async"></div>
+<section class="galeria" aria-label="Wiebke">
+<div class="col"><img src="/images/work/wiebke-29.jpg" alt="Wiebke" width="1600" height="1492" decoding="async"><img src="/images/work/wiebke-38.jpg" alt="Wiebke" width="1600" height="1067" loading="lazy" decoding="async"><img src="/images/work/wiebke-21.jpg" alt="Wiebke" width="1600" height="1527" loading="lazy" decoding="async"></div><div class="col"><img src="/images/work/wiebke-22.jpg" alt="Wiebke" width="1600" height="1067" decoding="async"><img src="/images/work/wiebke-30.jpg" alt="Wiebke" width="1600" height="1569" loading="lazy" decoding="async"><img src="/images/work/wiebke-06.jpg" alt="Wiebke" width="1600" height="2023" loading="lazy" decoding="async"></div>
 </section>
 </main>
 <nav aria-label="More work" class="px" style="padding-top:clamp(96px,10vw,150px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
