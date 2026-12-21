@@ -107,7 +107,7 @@ def header(home=''):
 </header>
 <nav class="navmob cap" aria-label="Main"><a href="/#work">Work</a><a href="/#journal">Journal</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>"""
 
-FOOT_BASE = """<div class="base"><span class="cap mute" style="font-size:11px">© 2026 Diego Larios</span><span class="cap mute" style="font-size:11px">Mexico · Worldwide</span></div>"""
+FOOT_BASE = """<div class="base"><span class="cap mute" style="font-size:11px">© 2026 Diego Larios</span><span class="cap mute" style="font-size:11px">Based worldwide</span></div>"""
 
 def home():
     ld = {"@context": "https://schema.org", "@graph": [
@@ -115,14 +115,14 @@ def home():
         {"@type": "Person", "@id": SITE + "/#diego", "name": "Diego Larios", "url": SITE + "/",
          "image": SITE + "/images/work/" + D['about_photo'] + ".jpg",
          "jobTitle": "Creative director and photographer",
-         "description": "Creative director and photographer based in Mexico, working worldwide. Founder of WD Studio.",
+         "description": "Creative director and photographer, based worldwide. Founder of WD Studio.",
          "worksFor": {"@type": "Organization", "name": "WD Studio", "url": "https://wdstudio.agency/"},
          "sameAs": ["https://instagram.com/foreverrjung", "https://wdstudio.agency/"],
          "knowsAbout": ["Creative direction", "Fashion photography", "Portrait photography", "Editorial photography"]}]}
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n' + \
             f'<link rel="preload" as="image" href="/images/work/{P[D["featured"][0]]["cover"]}-900.jpg">'
     out = [head('Diego Larios — Creative direction & photography',
-                'Diego Larios is a creative director and photographer based in Mexico, working worldwide. Editorial, portrait and fashion work.',
+                'Diego Larios is a creative director and photographer, based worldwide. Editorial, portrait and fashion work.',
                 SITE + '/', '/images/work/' + P[D['featured'][0]]['cover'] + '.jpg', extra), header()]
     out.append("""<main>
 <section class="hero px">
@@ -160,8 +160,8 @@ def home():
 <div class="frame" style="flex:0 1 420px;aspect-ratio:4/5">{img(D['about_photo'], 'Diego Larios', 'cover', True)}</div>
 <div style="flex:1 1 420px;max-width:620px">
 <p class="cap mute" style="margin:0 0 20px">About</p>
-<p class="serif" style="margin:0 0 20px;font-size:clamp(28px,2.8vw,40px);line-height:1.15">Creative director and photographer, based in Mexico.</p>
-<p style="margin:0;font-size:15px;line-height:1.6;color:#555">Founder of <a href="https://wdstudio.agency" style="border-bottom:1px solid #BBB">WD Studio</a>. Available worldwide.</p>
+<p class="serif" style="margin:0 0 20px;font-size:clamp(28px,2.8vw,40px);line-height:1.15">Creative director and photographer, based worldwide.</p>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#555">Founder of <a href="https://wdstudio.agency" style="border-bottom:1px solid #BBB">WD Studio</a>. Available for commissions.</p>
 </div>
 </section>
 </main>
