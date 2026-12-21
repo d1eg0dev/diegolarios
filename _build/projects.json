@@ -1,0 +1,35 @@
+{
+  "_nota": "Lista del portafolio. Fotos en /images/work/<nombre>.jpg y miniatura <nombre>-900.jpg. Después correr: python3 _build/build.py",
+  "featured": ["hailey-hanson", "natalia-zubrzycka", "cairo", "wiebke"],
+  "projects": [
+    {"slug": "hailey-hanson", "title": "Hailey Hanson", "role": "Tokyo · Creative direction, photography", "cover": "hailey-01",
+     "credits": [["Model", "Hailey Hanson"], ["Creative direction", "Diego Larios"], ["Photography", "Diego Larios"], ["Location", "Tokyo, 2026"]],
+     "note": "", "images": ["hailey-01", "hailey-21", "hailey-19", "hailey-09", "hailey-04", "hailey-24"]},
+    {"slug": "natalia-zubrzycka", "title": "Natalia Zubrzycka", "role": "Madrid · Creative direction, photography", "cover": "natalia-52",
+     "credits": [["Model", "Natalia Zubrzycka"], ["Creative direction", "Diego Larios"], ["Photography", "Diego Larios"], ["Location", "Madrid, 2026"]],
+     "note": "", "images": ["natalia-52", "natalia-44", "natalia-61", "natalia-39", "natalia-74", "natalia-20"]},
+    {"slug": "cairo", "title": "Cairo", "role": "Cairo · Creative direction, photography", "cover": "cairo-01",
+     "credits": [["Creative direction", "Diego Larios"], ["Photography", "Diego Larios"], ["Location", "Cairo, 2025"]],
+     "note": "", "images": ["cairo-01", "cairo-28", "cairo-19", "cairo-24", "cairo-27", "cairo-22", "cairo-11"]},
+    {"slug": "wiebke", "title": "Wiebke", "role": "Da Nang · Photography", "cover": "wiebke-29",
+     "credits": [["Model", "Wiebke"], ["Photography", "Diego Larios"], ["Location", "Da Nang, Vietnam, 2026"]],
+     "note": "", "images": ["wiebke-29", "wiebke-22", "wiebke-38", "wiebke-30", "wiebke-21", "wiebke-06"]},
+    {"slug": "ipek-savar", "title": "İpek Savar", "role": "Portrait · Photography", "cover": "ipek-04",
+     "credits": [["Model", "İpek Savar"], ["Photography", "Diego Larios"], ["Year", "2026"]],
+     "note": "", "images": ["ipek-04", "ipek-24", "ipek-23", "ipek-08", "ipek-10", "ipek-14"]},
+    {"slug": "alexandra-huerta", "title": "Alexandra Huerta", "role": "Editorial · Creative direction, photography", "cover": "alexandra-13",
+     "credits": [["Model", "Alexandra Huerta"], ["Creative direction", "Diego Larios"], ["Photography", "Diego Larios"], ["Year", "2026"]],
+     "note": "", "images": ["alexandra-13", "alexandra-16", "alexandra-20", "alexandra-10", "alexandra-06", "alexandra-05"]},
+    {"slug": "anna-andrushchyshyn", "title": "Anna Andrushchyshyn", "role": "Night · Photography", "cover": "anna-07",
+     "credits": [["Model", "Anna Andrushchyshyn"], ["Photography", "Diego Larios"], ["Year", "2026"]],
+     "note": "", "images": ["anna-07", "anna-08", "anna-03", "anna-05", "anna-01"]},
+    {"slug": "egypt", "title": "Egypt, on film", "role": "Travel · 35mm", "cover": "deir",
+     "credits": [["Photography", "Diego Larios"], ["Format", "35mm film"], ["Location", "Egypt"]],
+     "note": "", "images": ["deir", "tunnel", "temple", "pyramids", "blur"]}
+  ],
+  "journal": [
+    {"date": "Nov 2026", "title": "Chapter 2: Barcelona", "url": "https://www.instagram.com/foreverrjung/reel/DgGNUbQO97q/"},
+    {"date": "Oct 2026", "title": "Chapter 1: Madrid", "url": "https://www.instagram.com/foreverrjung/reel/DfidkHSMDCq/"}
+  ],
+  "about_photo": "abusimbel"
+}
