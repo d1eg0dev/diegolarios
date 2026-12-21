@@ -35,7 +35,6 @@
         "hailey-01",
         "hailey-21",
         "hailey-19",
-        "hailey-09",
         "hailey-04",
         "hailey-24"
       ]
@@ -105,7 +104,8 @@
         "cairo-27",
         "cairo-22",
         "cairo-11"
-      ]
+      ],
+      "focus": "64% 50%"
     },
     {
       "slug": "wiebke",
@@ -134,7 +134,8 @@
         "wiebke-30",
         "wiebke-21",
         "wiebke-06"
-      ]
+      ],
+      "focus": "72% 50%"
     },
     {
       "slug": "ipek-savar",
@@ -163,7 +164,8 @@
         "ipek-08",
         "ipek-10",
         "ipek-14"
-      ]
+      ],
+      "focus": "88% 50%"
     },
     {
       "slug": "alexandra-huerta",
@@ -196,7 +198,8 @@
         "alexandra-10",
         "alexandra-06",
         "alexandra-05"
-      ]
+      ],
+      "focus": "45% 50%"
     },
     {
       "slug": "anna-andrushchyshyn",
@@ -224,7 +227,8 @@
         "anna-03",
         "anna-05",
         "anna-01"
-      ]
+      ],
+      "focus": "42% 50%"
     },
     {
       "slug": "egypt",

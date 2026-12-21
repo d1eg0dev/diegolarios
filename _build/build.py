@@ -53,8 +53,9 @@ a:hover .frame img{transform:scale(1.02)}
 .strip>a{flex:0 0 25%}.strip .frame{height:clamp(360px,34vw,520px)}
 .strip p{margin:10px 12px 0;font-size:11px}
 .h2{margin:0;font-size:clamp(40px,4.4vw,64px);line-height:1;letter-spacing:-.01em}
-.workgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:44px 12px}
-.workgrid .frame{aspect-ratio:3/2}
+.workgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 12px}
+.workgrid .frame{aspect-ratio:4/5}
+@media (max-width:1100px){.workgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .jrow{display:grid;grid-template-columns:120px 1fr auto;gap:24px;align-items:baseline;padding:22px 0;border-top:1px solid #E2E2E2}
 .jrow:last-child{border-bottom:1px solid #E2E2E2}
 .wrap{max-width:1360px;margin:0 auto}
@@ -69,7 +70,7 @@ footer .mail{display:inline-block;font-size:clamp(34px,6.4vw,104px);line-height:
 .galeria img{width:100%;height:auto;display:block;background:#EEE}
 .ficha{max-width:1120px;margin:0 auto;padding:clamp(64px,8vw,110px) clamp(20px,4vw,40px) clamp(48px,6vw,80px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px}
 .ficha h1{margin:0;font-size:clamp(44px,6vw,88px);line-height:.95;letter-spacing:-.02em}
-@media (max-width:760px){.galeria{grid-template-columns:1fr}.galeria .col:last-child{padding-top:0}}
+@media (max-width:760px){.galeria{gap:10px;padding:0 12px}.galeria .col{gap:10px}.galeria .col:last-child{padding-top:48px}}
 .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
 .seq img{width:100%}
 .seq .v{max-width:min(100%,760px);margin:0 auto}
@@ -148,7 +149,8 @@ def home():
 </div>
 <div class="workgrid">""")
     for p in D['projects']:
-        out.append(f'<a href="/work/{p["slug"]}/"><div class="frame">{img(p["cover"], p["title"], "cover", True)}</div>'
+        foco = f' style="object-position:{p["focus"]}"' if p.get('focus') else ''
+        out.append(f'<a href="/work/{p["slug"]}/"><div class="frame">{img(p["cover"], p["title"], "cover", True).replace("<img", "<img" + foco, 1)}</div>'
                    f'<p class="cap" style="margin:12px 0 0">{E(p["title"])}</p><p class="mute" style="margin:4px 0 0;font-size:13px">{E(p["role"])}</p></a>')
     out.append("""</div>
 </section>
@@ -201,9 +203,10 @@ def project(i):
 <dl class="credits" style="flex:0 1 380px">{cr}</dl>
 </section>
 <section class="galeria" aria-label="{E(p['title'])}">""")
-    cols = [[], []]
+    cols, alto = [[], []], [0.0, 0.18]   # la derecha arranca más abajo
     for i, n in enumerate(ims):
-        cols[i % 2].append(img(n, alt, eager=i < 2))
+        w, h = size(n); k = 0 if alto[0] <= alto[1] else 1
+        cols[k].append(img(n, alt, eager=i < 2)); alto[k] += h / w + 0.06
     out.append(''.join('<div class="col">' + ''.join(c) + '</div>' for c in cols))
     if p.get('note'):
         out.append(f'</section><p class="serif" style="max-width:760px;margin:0 auto;padding:clamp(64px,8vw,120px) clamp(20px,4vw,40px);font-size:clamp(26px,2.6vw,36px);line-height:1.2">{E(p["note"])}</p><section>')
